@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animated SVG Rocket</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,#172554,#080d20 70%);font-family:Arial,sans-serif;color:#eef5ff}
+main{text-align:center;padding:24px}
+h1{letter-spacing:2px;margin:0 0 8px}
+p{color:#b5c6e6;margin:0 0 20px}
+.stage{width:340px;height:340px;display:grid;place-items:center;border:1px solid #526080;border-radius:24px;background:linear-gradient(145deg,#172554aa,#090f25);box-shadow:0 20px 60px #0008}
+svg{width:300px;height:300px}
+.rocket{transform-origin:150px 150px;animation:hover 2.2s ease-in-out infinite}
+.flame{transform-origin:150px 205px;animation:flame .16s ease-in-out infinite alternate}
+.core{transform-origin:150px 205px;animation:core .12s ease-in-out infinite alternate}
+.star{transform-box:fill-box;transform-origin:center;animation:twinkle 1.8s ease-in-out infinite}
+.s2{animation-delay:.5s}.s3{animation-delay:1s}.s4{animation-delay:.25s}
+.smoke{transform-box:fill-box;transform-origin:center;animation:puff 1.4s ease-out infinite}
+@keyframes hover{0%,100%{transform:translateY(4px) rotate(-2deg)}50%{transform:translateY(-7px) rotate(2deg)}}
+@keyframes flame{from{transform:scaleY(.78) scaleX(.92);opacity:.85}to{transform:scaleY(1.18) scaleX(1.08);opacity:1}}
+@keyframes core{from{transform:scaleY(.75)}to{transform:scaleY(1.2)}}
+@keyframes twinkle{0%,100%{opacity:.35;transform:scale(.75)}50%{opacity:1;transform:scale(1.2)}}
+@keyframes puff{0%{opacity:.55;transform:translateY(0) scale(.7)}100%{opacity:0;transform:translateY(18px) scale(1.35)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+</style>
+</head>
+<body>
+<main>
+<h1>ROCKET LAUNCH</h1>
+<p>Animated SVG illustration · 300 × 300 px</p>
+<div class="stage">
+<!-- SVG artwork is exactly 300 by 300 pixels. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" role="img" aria-labelledby="title desc">
+<title id="title">Animated rocket</title>
+<desc id="desc">A colorful rocket floats in space with a flickering flame and twinkling stars.</desc>
+<defs>
+<linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#b9d8ff"/></linearGradient>
+<linearGradient id="fin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fb7185"/><stop offset="1" stop-color="#be123c"/></linearGradient>
+<linearGradient id="fire" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff7ad"/><stop offset=".45" stop-color="#fb923c"/><stop offset="1" stop-color="#ef4444"/></linearGradient>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g fill="#dbeafe">
+<path class="star" d="M42 53l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/>
+<path class="star s2" d="M245 64l2.5 6.5 6.5 2.5-6.5 2.5-2.5 6.5-2.5-6.5-6.5-2.5 6.5-2.5z"/>
+<circle class="star s3" cx="70" cy="145" r="2"/><circle class="star s4" cx="226" cy="190" r="2.5"/>
+<circle class="star s2" cx="70" cy="230" r="1.8"/><circle class="star s3" cx="263" cy="130" r="1.7"/>
+<circle class="star" cx="115" cy="42" r="1.8"/>
+</g>
+<g fill="none" stroke="#93c5fd" stroke-width="2" stroke-linecap="round" opacity=".75">
+<path class="star s4" d="M205 112v10m-5-5h10"/><path class="star s2" d="M88 88v8m-4-4h8"/>
+</g>
+<g class="smoke" fill="#93c5fd" opacity=".45"><circle cx="132" cy="236" r="8"/><circle cx="150" cy="243" r="10"/><circle cx="168" cy="236" r="8"/></g>
+<g class="rocket">
+<path d="M126 174Q105 184 103 211Q119 207 137 196Z" fill="url(#fin)" stroke="#881337" stroke-width="2"/>
+<path d="M174 174Q195 184 197 211Q181 207 163 196Z" fill="url(#fin)" stroke="#881337" stroke-width="2"/>
+<path d="M150 47C126 69 116 105 116 151V187Q150 207 184 187V151C184 105 174 69 150 47Z" fill="url(#body)" stroke="#64748b" stroke-width="2.5"/>
+<path d="M150 47C137 59 128 76 123 94H177C172 76 163 59 150 47Z" fill="#fb7185" stroke="#9f1239" stroke-width="2"/>
+<circle cx="150" cy="119" r="17" fill="#2563eb" stroke="#e0f2fe" stroke-width="5"/>
+<circle cx="150" cy="119" r="10" fill="#7dd3fc"/>
+<path d="M144 112Q151 106 157 113" fill="none" stroke="#eff6ff" stroke-width="3" stroke-linecap="round"/>
+<path d="M121 157H179" stroke="#94a3b8" stroke-width="3" opacity=".7"/>
+<circle cx="132" cy="174" r="3" fill="#fb7185"/><circle cx="168" cy="174" r="3" fill="#fb7185"/>
+<path d="M137 190V204Q150 211 163 204V190Z" fill="#64748b" stroke="#334155" stroke-width="2"/>
+<g class="flame" filter="url(#glow)"><path d="M139 204Q132 225 150 252Q168 225 161 204Q155 215 150 218Q145 215 139 204Z" fill="url(#fire)"/></g>
+<path class="core" d="M145 207Q141 225 150 238Q159 225 155 207Q151 216 150 218Q148 215 145 207Z" fill="#fff7ed"/>
+</g>
+</svg>
+</div>
+</main>
+</body>
+</html>
