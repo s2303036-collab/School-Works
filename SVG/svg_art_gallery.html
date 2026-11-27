@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SVG Art Gallery — Seven Element Combinations</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 32px 18px 48px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #182235;
+    background: linear-gradient(135deg, #eef4ff, #f8f3ff);
+  }
+  header { max-width: 1100px; margin: 0 auto 30px; text-align: center; }
+  h1 { margin: 0 0 10px; font-size: clamp(1.8rem, 4vw, 2.7rem); }
+  header p { margin: 0; color: #596579; line-height: 1.6; }
+  .gallery {
+    max-width: 1100px; margin: auto;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+  }
+  .art-card {
+    background: #fff; border: 1px solid #e1e7f0; border-radius: 18px;
+    padding: 18px; box-shadow: 0 10px 28px rgba(33, 49, 79, .08);
+    display: flex; flex-direction: column; align-items: center;
+  }
+  .art-card h2 { font-size: 1rem; margin: 0 0 14px; text-align: center; }
+  svg {
+    display: block; width: 200px; height: 300px;
+    border-radius: 10px; background: #f8fafc;
+    border: 1px solid #e7edf5;
+  }
+  .art-card p { margin: 12px 0 0; font-size: .85rem; color: #667085; text-align: center; }
+  footer { text-align: center; color: #788397; font-size: .82rem; margin: 28px auto 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>SVG Art Gallery</h1>
+  <p>Seven original graphical artworks created with the required SVG element combinations.<br>
+  Each artwork uses an SVG canvas measuring exactly 200 × 300 pixels.</p>
+</header>
+
+<main class="gallery">
+  <section class="art-card">
+    <h2>1. Line and Circle</h2>
+    <svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300" role="img" aria-label="Sunrise made with lines and circles">
+      <rect width="200" height="300" fill="#fff7ed"/>
+      <circle cx="100" cy="112" r="48" fill="#fb923c"/>
+      <line x1="100" y1="28" x2="100" y2="8" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+      <line x1="42" y1="54" x2="28" y2="40" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+      <line x1="158" y1="54" x2="172" y2="40" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+      <line x1="18" y1="112" x2="40" y2="112" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+      <line x1="160" y1="112" x2="182" y2="112" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+      <line x1="30" y1="205" x2="170" y2="205" stroke="#7c2d12" stroke-width="4" stroke-linecap="round"/>
+      <line x1="48" y1="224" x2="152" y2="224" stroke="#ea580c" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="48" cy="260" r="8" fill="#fdba74"/>
+      <circle cx="150" cy="270" r="12" fill="#fed7aa"/>
+      <line x1="25" y1="245" x2="175" y2="245" stroke="#c2410c" stroke-width="2"/>
+    </svg>
+    <p>A warm sunrise with rays and horizon details.</p>
+  </section>
+
+  <section class="art-card">
+    <h2>2. Circle and Rectangle</h2>
+    <svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300" role="img" aria-label="Colorful geometric city">
+      <rect width="200" height="300" fill="#e0f2fe"/>
+      <circle cx="153" cy="52" r="25" fill="#facc15"/>
+      <rect x="12" y="130" width="45" height="150" rx="4" fill="#2563eb"/>
+      <rect x="65" y="92" width="55" height="188" rx="4" fill="#7c3aed"/>
+      <rect x="128" y="145" width="60" height="135" rx="4" fill="#0f766e"/>
+      <rect x="22" y="148" width="12" height="18" fill="#bfdbfe"/>
+      <rect x="40" y="148" width="10" height="18" fill="#bfdbfe"/>
+      <rect x="77" y="112" width="13" height="18" fill="#ddd6fe"/>
+      <rect x="97" y="112" width="13" height="18" fill="#ddd6fe"/>
+      <rect x="77" y="145" width="13" height="18" fill="#ddd6fe"/>
+      <rect x="97" y="145" width="13" height="18" fill="#ddd6fe"/>
+      <rect x="141" y="164" width="13" height="18" fill="#99f6e4"/>
+      <rect x="162" y="164" width="13" height="18" fill="#99f6e4"/>
+      <rect x="0" y="280" width="200" height="20" fill="#334155"/>
+      <circle cx="153" cy="52" r="8" fill="#fde68a"/>
+    </svg>
+    <p>A bright city skyline built from simple shapes.</p>
+  </section>
+
+  <section class="art-card">
+    <h2>3. Polyline and Circle</h2>
+    <svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300" role="img" aria-label="Mountain landscape with a winding path">
+      <rect width="200" height="300" fill="#ecfeff"/>
+      <circle cx="150" cy="62" r="27" fill="#fbbf24"/>
+      <polyline points="0,175 35,112 65,157 103,88 145,164 174,125 200,170" fill="none" stroke="#0f766e" stroke-width="8" stroke-linejoin="round"/>
+      <polyline points="0,205 42,160 78,198 119,140 160,196 200,160" fill="none" stroke="#14b8a6" stroke-width="7" stroke-linejoin="round"/>
+      <polyline points="0,230 35,218 70,230 105,214 140,232 175,215 200,225" fill="none" stroke="#166534" stroke-width="5"/>
+      <polyline points="92,300 104,260 91,232 110,207 102,184" fill="none" stroke="#b45309" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="150" cy="62" r="7" fill="#fef3c7"/>
+      <circle cx="25" cy="45" r="5" fill="#38bdf8"/>
+      <circle cx="48" cy="65" r="3" fill="#38bdf8"/>
+    </svg>
+    <p>A mountain scene with a winding trail and sun.</p>
+  </section>
+
+  <section class="art-card">
+    <h2>4. Polygon and Ellipse</h2>
+    <svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300" role="img" aria-label="Stylized flower using polygons and ellipses">
+      <rect width="200" height="300" fill="#fdf2f8"/>
+      <polygon points="100,112 116,155 160,143 132,180 162,211 117,205 100,250 83,205 38,211 68,180 40,143 84,155" fill="#f472b6" stroke="#be185d" stroke-width="3"/>
+      <ellipse cx="100" cy="80" rx="18" ry="42" fill="#fb7185"/>
+      <ellipse cx="100" cy="80" rx="18" ry="42" fill="#fb7185" transform="rotate(60 100 155)"/>
+      <ellipse cx="100" cy="80" rx="18" ry="42" fill="#fb7185" transform="rotate(120 100 155)"/>
+      <ellipse cx="100" cy="80" rx="18" ry="42" fill="#fb7185" transform="rotate(180 100 155)"/>
+      <ellipse cx="100" cy="80" rx="18" ry="42" fill="#fb7185" transform="rotate(240 100 155)"/>
+      <ellipse cx="100" cy="80" rx="18" ry="42" fill="#fb7185" transform="rotate(300 100 155)"/>
+      <ellipse cx="100" cy="155" rx="22" ry="22" fill="#fef08a" stroke="#a16207" stroke-width="3"/>
+      <polygon points="100,252 82,290 118,290" fill="#16a34a"/>
+    </svg>
+    <p>A decorative flower made from petals and polygons.</p>
+  </section>
+
+  <section class="art-card">
+    <h2>5. Circle, Line and Rectangle</h2>
+    <svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300" role="img" aria-label="Rocket in outer space">
+      <rect width="200" height="300" fill="#111827"/>
+      <circle cx="28" cy="42" r="3" fill="#fff"/>
+      <circle cx="164" cy="35" r="4" fill="#fde68a"/>
+      <circle cx="42" cy="120" r="3" fill="#fff"/>
+      <circle cx="174" cy="180" r="3" fill="#fff"/>
+      <circle cx="30" cy="250" r="4" fill="#c4b5fd"/>
+      <rect x="78" y="78" width="44" height="125" rx="21" fill="#e2e8f0" stroke="#64748b" stroke-width="3"/>
+      <rect x="88" y="115" width="24" height="28" rx="12" fill="#38bdf8" stroke="#075985" stroke-width="3"/>
+      <rect x="91" y="195" width="18" height="32" fill="#f97316"/>
+      <circle cx="100" cy="85" r="20" fill="#ef4444"/>
+      <line x1="78" y1="160" x2="58" y2="190" stroke="#facc15" stroke-width="7" stroke-linecap="round"/>
+      <line x1="122" y1="160" x2="142" y2="190" stroke="#facc15" stroke-width="7" stroke-linecap="round"/>
+      <line x1="100" y1="228" x2="100" y2="268" stroke="#fb923c" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="100" cy="270" r="9" fill="#fbbf24"/>
+    </svg>
+    <p>A rocket flying through a starry night sky.</p>
+  </section>
+
+  <section class="art-card">
+    <h2>6. Polyline and Polygon</h2>
+    <svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300" role="img" aria-label="Abstract ocean sailboat">
+      <rect width="200" height="300" fill="#e0f2fe"/>
+      <polygon points="0,190 200,190 200,300 0,300" fill="#0284c7"/>
+      <polygon points="96,65 96,190 35,190" fill="#f97316" stroke="#9a3412" stroke-width="3"/>
+      <polygon points="106,90 106,190 165,190" fill="#fef3c7" stroke="#92400e" stroke-width="3"/>
+      <polygon points="28,198 174,198 150,232 55,232" fill="#78350f"/>
+      <polyline points="0,220 25,212 50,220 75,212 100,220 125,212 150,220 175,212 200,220" fill="none" stroke="#bae6fd" stroke-width="5"/>
+      <polyline points="0,255 25,247 50,255 75,247 100,255 125,247 150,255 175,247 200,255" fill="none" stroke="#7dd3fc" stroke-width="5"/>
+      <polyline points="0,280 25,272 50,280 75,272 100,280 125,272 150,280 175,272 200,280" fill="none" stroke="#bae6fd" stroke-width="4"/>
+    </svg>
+    <p>A sailboat on stylized waves using angular shapes.</p>
+  </section>
+
+  <section class="art-card">
+    <h2>7. All Five SVG Elements</h2>
+    <svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300" role="img" aria-label="Fantasy garden with sun, flowers and hills">
+      <rect width="200" height="300" fill="#eff6ff"/>
+      <circle cx="154" cy="48" r="25" fill="#facc15"/>
+      <line x1="154" y1="12" x2="154" y2="3" stroke="#eab308" stroke-width="4"/>
+      <line x1="118" y1="48" x2="108" y2="48" stroke="#eab308" stroke-width="4"/>
+      <line x1="190" y1="48" x2="199" y2="48" stroke="#eab308" stroke-width="4"/>
+      <polygon points="0,210 48,145 92,210" fill="#86efac"/>
+      <polygon points="62,210 125,128 190,210" fill="#4ade80"/>
+      <ellipse cx="100" cy="242" rx="120" ry="55" fill="#15803d"/>
+      <polyline points="0,230 35,218 70,230 105,218 140,230 175,218 200,226" fill="none" stroke="#bbf7d0" stroke-width="4"/>
+      <line x1="52" y1="240" x2="52" y2="190" stroke="#166534" stroke-width="5"/>
+      <line x1="145" y1="250" x2="145" y2="190" stroke="#166534" stroke-width="5"/>
+      <circle cx="52" cy="183" r="12" fill="#f472b6"/>
+      <circle cx="145" cy="183" r="12" fill="#c084fc"/>
+      <ellipse cx="40" cy="210" rx="13" ry="6" fill="#4ade80" transform="rotate(-25 40 210)"/>
+      <ellipse cx="157" cy="216" rx="13" ry="6" fill="#4ade80" transform="rotate(25 157 216)"/>
+      <rect x="88" y="250" width="24" height="25" rx="4" fill="#a16207"/>
+      <polygon points="100,218 78,252 122,252" fill="#22c55e"/>
+    </svg>
+    <p>A garden scene combining circles, rectangles, polylines, polygons and ellipses.</p>
+  </section>
+</main>
+<footer>Created with HTML and inline SVG • Canvas size: 200 × 300 pixels per artwork</footer>
+</body>
+</html>
